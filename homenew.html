@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html >
+<head>
+<title>Accommodation</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+}
+
+/* Top navigation bar */
+.navbar {
+  background-color: #0a0d14;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
+
+/* Hero section with search */
+.hero {
+  background-color: #7b0e00;
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.search-box {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  max-width: 800px;
+  margin: 25px auto 0;
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.search-box input,
+.search-box select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  flex: 1;
+  min-width: 140px;
+}
+
+button {
+  padding: 10px 25px;
+  background-color: #f59e0b;
+  border: none;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #d97706;
+}
+
+/* General sections */
+.section {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.section h2 {
+  text-align: center;
+  color: #30022d;
+}
+
+/* Listing cards */
+.cards {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.card {
+  background-color: rgb(169, 205, 228);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  flex: 1;
+  min-width: 230px;
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.price {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+/* Login and contact boxes */
+.form-box {
+  background-color: rgb(241, 203, 233);
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 25px;
+  margin-top: 20px;
+}
+
+.form-box input,
+.form-box textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-family: Arial, sans-serif;
+}
+
+footer {
+  background-color: #1e3a8a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Navigation -->
+<div class="navbar">
+  <h1>ACCOMMODATION</h1>
+  <div>
+    <a href="#home">Home</a>
+    <a href="listingsim.html">Listings</a>
+    <a href="aboutim.html">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#login">Login</a>
+  </div>
+</div>
+
+<!-- Hero + search -->
+<div class="hero" id="home">
+  <h2>Find a flat or PG near your university</h2>
+  <p>Stop travelling 5 hours a day. Compare prices and distance in one place.</p>
+
+  <form class="search-box">
+    <input type="text" placeholder="Location">
+    <input type="number" placeholder="Max budget (Rs.)">
+    <select>
+      <option>Flat</option>
+      <option>PG</option>
+    </select>
+    <button type="submit">Search</button>
+  </form>
+</div>
+
+<!-- Listings -->
+<div class="section" id="listings">
+  <h2>Available accommodation</h2>
+  <div class="cards">
+    <div class="card">
+      <h3>Sunrise PG</h3>
+      <p>Distance: 1 km from university</p>
+      <p>Wi-Fi, meals, laundry</p>
+      <p class="price">Rs. 6,200 / month</p>
+    </div>
+    <div class="card">
+      <h3>Green Residency (Flat)</h3>
+      <p>Distance: 1.2 km from university</p>
+      <p>Furnished, parking</p>
+      <p class="price">Rs. 12,000 / month</p>
+    </div>
+    <div class="card">
+      <h3>Scholar's Nest PG</h3>
+      <p>Distance: 1.3 km from university</p>
+      <p>Wi-Fi, AC, study room</p>
+      <p class="price">Rs. 8,000 / month</p>
+    </div>
+     <div class="card">
+      <h3>EARTHLY PALETES Flat</h3>
+      <p>Distance: 0.2 km from university</p>
+      <p>Wi-Fi, non-AC, study room</p>
+      <p class="price">Rs. 6,000 / month</p>
+    </div>
+  </div>
+</div>
+
+<!-- About -->
+<div class="section" id="about">
+  <h2>About</h2>
+  <div class="form-box">
+    <p>Many day scholars travel 4.5 to 5 hours every day to reach college. This website helps students find a flat or PG near the university, compare prices, and see how far each place is.</p>
+  </div>
+</div>
+
+<!-- Login -->
+<div class="section" id="login">
+  <h2>Login</h2>
+  <form class="form-box">
+    <input type="email" placeholder="Email" required>
+    <input type="password" placeholder="Password" required>
+    <button type="submit">Login</button>
+  </form>
+</div>
+
+<!-- Contact -->
+<div class="section" id="contact">
+  <h2>Contact us</h2>
+  <form class="form-box">
+    <input type="text" placeholder="Your name" required>
+    <input type="email" placeholder="Your email" required>
+    <textarea rows="4" placeholder="Your message" required></textarea>
+    <button type="submit">Send message</button>
+  </form>
+</div>
+
+<footer>
+  <p>Made by Kartavya Yadav | Fundamentals of Web Design</p>
+</footer>
+
+</body>
+</html>
